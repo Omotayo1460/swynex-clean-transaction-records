@@ -9,7 +9,7 @@ This project cleans, standardizes, and validates a retail transaction dataset in
 
 ## Repository Contents
 - `cleaned_retail-sales.csv` — Cleaned retail transaction dataset (`500` unique `order_id` rows; typed columns).
-- `cleaning_workflow.sql` — Reproducible SQL script covering profiling, deduplication, standardization, type casting, and verification.
+- `retailSales_cleaning_workflow.sql` — Reproducible SQL script covering profiling, deduplication, standardization, type casting, and verification.
 - `quality_log.xlsx` — Data quality log (`Q01`–`Q04`) documenting column-level issues, affected row counts, actions taken, and rationale.
 - `validation-evidence.xlsx` — Verification test suite (`T01`–`T03`) recording expected outputs, observed results, pass/fail status, and SQL query evidence.
 - `README.md` — Project overview, workflow summary, assumptions, and limitations.
