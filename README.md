@@ -1,7 +1,7 @@
 # Clean Transaction Records — SWYNEX Data Analyst Internship
 
 ## Overview
-This project cleans, standardizes, and validates a synthetic retail transaction dataset in PostgreSQL and documents data quality issues and verification tests in WPS Office (`quality_log` and `validation-evidence`).
+This project cleans, standardizes, and validates a retail transaction dataset in PostgreSQL and documents data quality issues and verification tests in WPS Office (`quality_log` and `validation-evidence`).
 
 ## Tools Used
 - **PostgreSQL (pgAdmin):** Data profiling, deduplication, `NULL` normalization, type casting, and post-cleaning verification queries.
